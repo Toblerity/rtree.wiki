@@ -9,3 +9,4 @@
 1. Commit with message "Release 1.1.0" and `git push <your-branch> v1.1.0`
 1. Create a pull request with an optional message
 1. Ensure all tests pass. Check the rendered docs from readthedocs.org and make sure the release notes look OK. If all is goo, click "Squash and merge"
+1. [Draft a new release](https://github.com/Toblerity/rtree/releases/new) with title "Release 1.1.0", creating a new tag "1.1.0", with content copied from rendered [changes](https://rtree.readthedocs.io/en/latest/changes.html), click "Publish release"
